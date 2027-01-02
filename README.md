@@ -14,9 +14,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nikhilgaikwad9540/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1796-second-largest-digit-in-a-string](https://github.com/nikhilgaikwad9540/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nikhilgaikwad9540/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1796-second-largest-digit-in-a-string](https://github.com/nikhilgaikwad9540/DSA/tree/master/1796-second-largest-digit-in-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nikhilgaikwad9540/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
